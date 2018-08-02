@@ -21,11 +21,12 @@ The ZIP file contains:
     - tested with Python 3.6.5
     - requires `click`, `imageio` and `path`
     - use `python to_imgs.py --help` to read the help message
+    - use option `--img_format='png'` for better quality
     - usage example: 
         ````bash
         python to_imgs.py --in_mp4_file_path='videos/train/seq_42.mp4' --out_dir_path='frames/seq_42' --img_format='jpg'
         ````
-    - use option --img_format='png' for better quality
+
 
 
 - `visualize.py`: Python script that provides a visual representation of the annotations.
