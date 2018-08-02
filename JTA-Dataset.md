@@ -64,16 +64,16 @@ Each annotation file refers to a specific sequence (e.g. `seq_42.json` is the vi
 The associations between numerical identifier and type of joint are the following:
 
 ```
-0:  head_top
-1:  head_center
-2:  neck
-3:  right_clavicle
-4:  right_shoulder
-5:  right_elbow
-6:  right_wrist
-7:  left_clavicle
-8:  left_shoulder
-9:  left_elbow
+ 0: head_top
+ 1: head_center
+ 2: neck
+ 3: right_clavicle
+ 4: right_shoulder
+ 5: right_elbow
+ 6: right_wrist
+ 7: left_clavicle
+ 8: left_shoulder
+ 9: left_elbow
 10: left_wrist
 11: spine0
 12: spine1
