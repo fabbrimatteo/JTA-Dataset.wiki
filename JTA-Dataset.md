@@ -32,7 +32,7 @@ The ZIP file contains:
     - use `python visualize.py --help` to read the help message
     - usage example: 
       ```bash
-      python to_imgs.py --in_mp4_file_path='videos/train/seq_42.mp4' --json_file_path='annotations/train/seq_42.json' --out_mp4_file_path='vis_ann/seq_42.mp4'
+      python visualize.py --in_mp4_file_path='videos/train/seq_42.mp4' --json_file_path='annotations/train/seq_42.json' --out_mp4_file_path='vis_ann/seq_42.mp4'
       ```
 
 
