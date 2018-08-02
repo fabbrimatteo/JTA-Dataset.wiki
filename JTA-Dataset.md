@@ -54,7 +54,7 @@ Each annotation file refers to a specific sequence (e.g. `seq_42.json` is the vi
 | `row[8]` | occluded      | `1` if the joint is occluded; `0` otherwise                   |
 | `row[9]` | self-occluded | `1` if the joint is occluded by its owner; `0` otherwise      |
 
-* _Note_: 3D coordinates are relative to the position of the camera.
+* _Note_: 2D coordinates are relative to the top left corner of the frame, while 3D coordinates are relative to the position of the camera.
 
 #### Joint Types
 
@@ -114,7 +114,8 @@ The associations between numerical identifier and type of joint are the followin
   
 ## Citation
 
-We believe in open research and we are happy if you find this data useful. If you use it, please cite our [work](https://arxiv.org/abs/1803.08319).
+We believe in open research and we are happy if you find this data useful.   
+If you use it, please cite our [work](https://arxiv.org/abs/1803.08319).
 
 ```latex
 @inproceedings{fabbri2018learning,
