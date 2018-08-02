@@ -23,7 +23,7 @@ The ZIP file contains:
     - use `python to_imgs.py --help` to read the help message
     - usage example: 
         ````bash
-        python to_imgs.py --in_mp4_file_path='videos/train/seq_42.mp4' --out_dir_path='frames/seq_42'
+        python to_imgs.py --in_mp4_file_path='videos/train/seq_42.mp4' --out_dir_path='frames/seq_42' --format='png'
         ````
 
 - `visualize.py`: Python script that provides a visual representation of the annotations.
