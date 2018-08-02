@@ -50,10 +50,10 @@ Each annotation file refers to a specific sequence (e.g. `seq_42.json` is the vi
 | `row[1]` | person ID     | unique identifier of the person to which the joint belongs    |
 | `row[2]` | joint type    | identifier of the type of joint; see 'Joint Types' subsection |
 | `row[3]` | x2D           | 2D _x_ coordinate of the joint in pixel                       |
-| `row[4]` | y2D           | 2D y coordinate of the joint in pixel                         |
+| `row[4]` | y2D           | 2D _y_ coordinate of the joint in pixel                       |
 | `row[5]` | x3D           | 3D _x_ coordinate of the joint in meters                      |
-| `row[6]` | y3D           | 3D y coordinate of the joint in meters                        |
-| `row[7]` | z3D           | 3D z coordinate of the joint in meters                        |
+| `row[6]` | y3D           | 3D _y_ coordinate of the joint in meters                      |
+| `row[7]` | z3D           | 3D _z_ coordinate of the joint in meters                      |
 | `row[8]` | occluded      | `1` if the joint is occluded; `0` otherwise                   |
 | `row[9]` | self-occluded | `1` if the joint is occluded by its owner; `0` otherwise      |
 
