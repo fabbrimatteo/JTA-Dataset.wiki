@@ -22,6 +22,7 @@ The ZIP file contains:
     - requires `click`, `imageio` and `path`
     - use `python to_imgs.py --help` to read the help message
     - use option `--img_format='png'` for better quality
+    - each frame has a size of 1920×1080 _px_
     - usage example: 
         ````bash
         python to_imgs.py --in_mp4_file_path='videos/train/seq_42.mp4' --out_dir_path='frames/seq_42' --img_format='jpg'
