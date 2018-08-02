@@ -114,7 +114,10 @@ The associations between numerical identifier and type of joint are the followin
   ```python
   person_data = frame_data[frame_data[:, 1] == 3]
   ```
-  
+
+## Important Note
+This dataset was introduced in the paper "Learning to Detect and Track Visible and Occluded Body Joints in a Virtual World" (ECCV 2018). In the experimental section of this paper, when referring to the "test set", we mean the set consisting of the `test` and `val` directories of the JTA Dataset.
+
 ## Citation
 
 We believe in open research and we are happy if you find this data useful.   
