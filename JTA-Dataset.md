@@ -8,9 +8,9 @@ We collected a set of 512 full-HD videos (256 for training and 256 for testing),
 
 The ZIP file contains:
 - `annotations`: directory with dataset annotations
-    - `annotations/train`: directory with 256 annotation files (.JSON), one for each training sequence
-    - `annotations/test`: directory with 128 annotation files (.JSON), one for each testing sequence
-    - `annotations/val`: directory with 128 annotation files (.JSON), one for each validation sequence
+    - `annotations/train`: directory with 256 JSON files, one for each training sequence
+    - `annotations/test`: directory with 128 JSON files, one for each testing sequence
+    - `annotations/val`: directory with 128 JSON files, one for each validation sequence
 
 - `videos`: directory with dataset videos
     - `videos/train`: directory with 256 videos (.MP4), one for each training sequence
