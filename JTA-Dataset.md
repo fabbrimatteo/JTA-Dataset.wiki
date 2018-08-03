@@ -39,8 +39,11 @@ The ZIP file contains:
       python visualize.py --in_mp4_file_path='videos/train/seq_42.mp4' --json_file_path='annotations/train/seq_42.json' --out_mp4_file_path='vis_ann/seq_42.mp4'
       ```
 
-
 - `joint.py` and `pose.py`: support classes useful to the scripts.
+
+
+
+- `README.md`: readme with a link to this page.
 
 
 ## Annotations 
