@@ -27,9 +27,6 @@ The ZIP file contains:
         ````bash
         python to_imgs.py --in_mp4_file_path='videos/train/seq_42.mp4' --out_dir_path='frames/seq_42' --img_format='jpg'
         ````
-
-
-
 - `visualize.py`: Python script that provides a visual representation of the annotations.
     - tested with Python 3.6.5
     - requires `click`, `cv2`, `imageio`,  `matplotlib`, `numpy`,  and `path`
@@ -38,10 +35,7 @@ The ZIP file contains:
       ```bash
       python visualize.py --in_mp4_file_path='videos/train/seq_42.mp4' --json_file_path='annotations/train/seq_42.json' --out_mp4_file_path='vis_ann/seq_42.mp4'
       ```
-
-- `joint.py` and `pose.py`: support classes useful to the scripts.
-
-
+- `joint.py` and `pose.py`: support classes for the scripts.
 
 - `README.md`: readme with a link to this page.
 
