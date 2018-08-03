@@ -117,7 +117,7 @@ The associations between numerical identifier and type of joint are the followin
   ```
 
 ## Important Note
-This dataset was introduced in the paper "Learning to Detect and Track Visible and Occluded Body Joints in a Virtual World" (ECCV 2018). In the experimental section of this paper, when referring to the "test set", we mean the set consisting of the `test` and `val` directories of the JTA Dataset.
+This dataset was introduced in the paper "Learning to Detect and Track Visible and Occluded Body Joints in a Virtual World" (ECCV 2018). In the experimental section of the paper, when referring to the "test set", we mean the set consisting of the `test` and `val` directories of the JTA Dataset.
 
 ## Citation
 
