@@ -40,6 +40,8 @@ The ZIP file contains:
       ```
 
 
+- `joint.py` and `pose.py`: support classes useful to the scripts.
+
 
 ## Annotations 
 
