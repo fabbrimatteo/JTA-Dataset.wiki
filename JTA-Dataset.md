@@ -124,10 +124,10 @@ We believe in open research and we are happy if you find this data useful.
 If you use it, please cite our [work](https://arxiv.org/abs/1803.08319).
 
 ```latex
-@inproceedings{fabbri2018eccv,
-   title   = {Learning to Detect and Track Visible and Occluded Body Joints in a Virtual World},
-   author  = {Fabbri, Matteo and Lanzi, Fabio and Calderara, Simone and Palazzi, Andrea and Vezzani, Roberto and Cucchiara, Rita},
-   journal = {ECCV},
-   year    = {2018}
+@inproceedings{fabbri2018learning,
+   title     = {Learning to Detect and Track Visible and Occluded Body Joints in a Virtual World},
+   author    = {Fabbri, Matteo and Lanzi, Fabio and Calderara, Simone and Palazzi, Andrea and Vezzani, Roberto and Cucchiara, Rita},
+   booktitle = {European Conference on Computer Vision (ECCV)},
+   year      = {2018}
  }
 ```
