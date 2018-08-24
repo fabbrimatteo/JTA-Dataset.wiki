@@ -57,7 +57,8 @@ Each annotation file refers to a specific sequence (e.g. `seq_42.json` is the vi
 | `row[8]` | occluded      | `1` if the joint is occluded; `0` otherwise                   |
 | `row[9]` | self-occluded | `1` if the joint is occluded by its owner; `0` otherwise      |
 
-* _Note_: 2D coordinates are relative to the top left corner of the frame, while 3D coordinates are relative to the position of the camera.
+* _Note_1: 2D coordinates are relative to the top left corner of the frame, while 3D coordinates are relative to the position of the camera.
+* _Note_2: frames are counted starting from 1.
 
 ### Joint Types
 
