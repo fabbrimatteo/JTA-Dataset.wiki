@@ -18,7 +18,7 @@ The ZIP file contains:
     - `videos/val`: directory with 128 videos (.MP4), one for each validation sequence
 
 - `to_imgs.py`: Python script that, given a video, splits it into its frames and saves them in a specified directory with the desired format (default = `JPG`)
-    - tested with Python 3.6.5
+    - requires Python >= 3.6
     - requires `click`, `imageio` and `path`
     - use `python to_imgs.py --help` to read the help message
     - use option `--img_format='png'` for better quality
@@ -28,7 +28,7 @@ The ZIP file contains:
         python to_imgs.py --in_mp4_file_path='videos/train/seq_42.mp4' --out_dir_path='frames/seq_42' --img_format='jpg'
         ````
 - `visualize.py`: Python script that provides a visual representation of the annotations.
-    - tested with Python 3.6.5
+    - requires Python >= 3.6
     - requires `click`, `cv2`, `imageio`,  `matplotlib`, `numpy`,  and `path`
     - use `python visualize.py --help` to read the help message
     - usage example: 
