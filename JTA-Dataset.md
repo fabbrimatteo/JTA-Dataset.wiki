@@ -4,7 +4,7 @@ We collected a set of 512 full-HD videos (256 for training and 256 for testing),
 ![banner](https://github.com/BobbySolo/JTA-Utils/blob/master/jta_banner.png)
 
 
-## ZIP File Content 
+## ZIP File Contents
 
 The ZIP file contains:
 - `annotations`: directory with dataset annotations
