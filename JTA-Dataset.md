@@ -89,7 +89,7 @@ The associations between numerical identifier and type of joint are the followin
 
 ### Annotation Management - Example
 
-* Read data of an annotation file and convert it to numpy array:
+- Read data of an annotation file and convert it to numpy array:
 
   ```python
   import json
@@ -101,6 +101,8 @@ The associations between numerical identifier and type of joint are the followin
       matrix = json.load(json_file)
       matrix = np.array(matrix)
   ```
+  
+  _Note_: reading large json files is slow. We suggest you to store the annotations in npy format using `np.save` and then loading them using `np.load`.
 
 - Get data of frame #118:
 
